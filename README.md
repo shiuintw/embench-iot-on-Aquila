@@ -1,8 +1,6 @@
 # Embench On Aquila
 
 >This is the embench compile for Aquila by Cheng-Yu Hsu.
->In this version, not all the software can be compiled.
->It will be updated if problem fixed.
 >You can use `make` at `examples/riscv32/Aquila/` to build the software at `examples/riscv32/Aquila/build/{sw_name}/{sw_name}.elf`
 
 ## Changes from upstream
